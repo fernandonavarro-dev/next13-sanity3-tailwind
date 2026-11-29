@@ -39,6 +39,67 @@
     ]
   },
   {
+    "slug": "alder-bend-grid-demo",
+    "title": "Alder Bend Grid Demo",
+    "category": "Live GIS demo",
+    "role": "GIS Web Developer | Independent project",
+    "summary": "An interactive electric-grid explorer for a fictional town, built entirely on synthetic data. Select a feeder or map asset to inspect its network, then filter historical outage events in a linked service-impact report.",
+    "techLabels": ["ArcGIS Maps SDK for JavaScript", "React", "TypeScript", "Vite", "Synthetic data"],
+    "bullets": [
+      "Built a keyboard-accessible feeder explorer that links lines, transformers, service points, poles, and work items to circuit details.",
+      "Connected region, district, and cause filters to map markers, outage and customer-impact KPIs, cause breakdowns, and an event table.",
+      "Made filtered scenarios shareable by URL and used a committed local sample and keyless basemap as the reliable default."
+    ],
+    "businessImpact": "A public, clickable demonstration of utility GIS workflows using generated data only—no client data or operational layers.",
+    "displayOrder": 6,
+    "linkToBuild": "https://basemap.studio/lab/alder-bend-grid-explorer/",
+    "gallery": [
+      {
+        "url": "/case-studies/basemap-alder-bend-grid-map.png",
+        "caption": "Fictional grid explorer with a selected feeder and linked assets",
+        "alt": "Alder Bend grid demo showing feeder lines, transformers and outage events on a dark basemap, with selected circuit asset counts in a side panel."
+      },
+      {
+        "url": "/case-studies/basemap-alder-bend-impact-report.png",
+        "caption": "Synthetic service-impact report filtered to one region",
+        "alt": "Service impact report filtered to one region, showing outage KPIs, events by cause and a matching events table."
+      }
+    ]
+  },
+  {
+    "slug": "interactive-map-stories",
+    "title": "Interactive Map Stories",
+    "category": "Public-data storytelling",
+    "role": "GIS Developer & Data Storyteller | Independent project",
+    "summary": "Twelve scroll-driven map stories built from attributed public data, from Ice Age coastlines to two centuries of economic history. Each story pairs its map with sources, methods, and limitations.",
+    "techLabels": ["React", "TypeScript", "Vite", "SVG & Canvas", "GEBCO", "Maddison Project", "Natural Earth"],
+    "bullets": [
+      "Sampled GEBCO 2026 bathymetry into regional rasters and built sea-level comparisons with exposed-shelf area estimates.",
+      "Generated equal-area country cartograms from the Maddison Project Database 2023, with GDP and population views across historical snapshots.",
+      "Designed scenes to show evidence and uncertainty, from John Snow's cholera map to tree-ring and survey records."
+    ],
+    "businessImpact": "Twelve live, sourced stories with method notes and companion carousels.",
+    "displayOrder": 7,
+    "linkToBuild": "https://basemap.studio/stories/",
+    "gallery": [
+      {
+        "url": "/case-studies/basemap-sea-took-sundaland.png",
+        "caption": "The World the Sea Took · Sunda Shelf",
+        "alt": "Sunda Shelf sea-level story comparing exposed coastline at two historical depths with a sea-level control and area estimates."
+      },
+      {
+        "url": "/case-studies/basemap-long-view-1950-cartogram.png",
+        "caption": "The Long View · 1950 GDP cartogram",
+        "alt": "The Long View story showing a 1950 world cartogram with countries sized by estimated GDP and a source-qualified map caption."
+      },
+      {
+        "url": "/case-studies/basemap-john-snow-exceptions.png",
+        "caption": "John Snow's map · exceptions and evidence",
+        "alt": "Annotated John Snow cholera map story identifying the workhouse and brewery exceptions in the 1855 evidence."
+      }
+    ]
+  },
+  {
     "slug": "enterprise-gis-operations-dashboard",
     "title": "Enterprise GIS Operations & Outage Dashboard",
     "role": "GIS Front-End Engineer | ArcGIS & React Integration",
