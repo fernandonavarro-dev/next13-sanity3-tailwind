@@ -35,7 +35,7 @@ export default function Projects({ projects }: Props) {
 
       {selected ? (
         <div className="grid min-h-0 flex-1 grid-cols-1 grid-rows-[auto_minmax(0,1fr)] gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] lg:grid-rows-1 lg:gap-4">
-          <div role="tablist" aria-label="Portfolio projects" className="grid min-h-0 grid-cols-2 gap-1.5 lg:grid-cols-1 lg:grid-rows-5 lg:gap-3">
+          <div role="tablist" aria-label="Portfolio projects" className="grid min-h-0 grid-cols-2 gap-1.5 overflow-y-auto lg:grid-cols-1 lg:auto-rows-fr lg:gap-1.5">
             {projects.map((project, index) => {
               const isSelected = selected.id === project.id;
               return (
@@ -50,10 +50,10 @@ export default function Projects({ projects }: Props) {
                   tabIndex={isSelected ? 0 : -1}
                   onClick={() => setSelectedId(project.id)}
                   onKeyDown={(event) => handleTabKeyDown(event, index)}
-                  className={`min-w-0 rounded-xl border px-3 py-2 text-left transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ff8af0] lg:flex lg:flex-col lg:justify-center lg:px-5 lg:py-4 ${isSelected ? 'border-[#ff25e2] bg-[#413244] shadow-[inset_3px_0_0_#ff25e2]' : 'border-gray-700 bg-[#303030] hover:border-gray-500 hover:bg-[#383838]'}`}
+                  className={`min-w-0 rounded-xl border px-3 py-2 text-left transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ff8af0] lg:flex lg:flex-col lg:justify-center lg:px-4 lg:py-2 ${isSelected ? 'border-[#ff25e2] bg-[#413244] shadow-[inset_3px_0_0_#ff25e2]' : 'border-gray-700 bg-[#303030] hover:border-gray-500 hover:bg-[#383838]'}`}
                 >
                   <span className="block text-[10px] font-medium uppercase tracking-[2px] text-[#ff8af0] lg:text-xs">{String(index + 1).padStart(2, '0')} <span className="hidden lg:inline">· {project.category || 'Project'}</span></span>
-                  <span className="mt-1 block text-xs font-semibold leading-snug text-white sm:text-sm lg:mt-2 lg:text-base">{project.title}</span>
+                  <span className="mt-1 block text-xs font-semibold leading-snug text-white sm:text-sm lg:mt-1 lg:text-sm xl:text-base">{project.title}</span>
                 </button>
               );
             })}

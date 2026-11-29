@@ -43,13 +43,13 @@ export default function Contact({ pageInfo }: Props) {
 
         <div className="space-y-4 md:space-y-10 leading-2 md:leading-0">
           <div className="flex items-center justify-center space-x-5">
-            <EnvelopeIcon className="h-5 w-5 sm:h-7 sm:w-7 animate-pulse text-[#ff25e2]" />
+            <EnvelopeIcon className="h-5 w-5 sm:h-7 sm:w-7 animate-pulse text-[#FF4FD8]" />
             <a className="text-base sm:text-xl underline" href={`mailto:${email}`}>{email}</a>
           </div>
         </div>
         <div className="space-y-4 md:space-y-10 leading-2 md:leading-0">
           <div className="flex items-center justify-center space-x-5">
-            <MapPinIcon className="h-5 w-5 sm:h-7 sm:w-7 animate-pulse text-[#ff25e2]" />
+            <MapPinIcon className="h-5 w-5 sm:h-7 sm:w-7 animate-pulse text-[#FF4FD8]" />
             <p className="text-base sm:text-xl ">{location}</p>
           </div>
         </div>
@@ -90,7 +90,7 @@ export default function Contact({ pageInfo }: Props) {
           />
           <button
             type="submit"
-            className="rounded-md bg-[#ff25e2]/80 py-4 md:py-5 px-10 text-lg font-bold text-gray-900 hover:bg-[#ff25e2]/40"
+            className="rounded-md bg-[#FF4FD8] py-4 md:py-5 px-10 text-lg font-bold text-gray-900 transition-colors hover:bg-[#FF80E6] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF80E6]"
           >
             Open email draft
           </button>

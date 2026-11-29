@@ -50,8 +50,8 @@ function fromSanity(project: Project, starter?: PortfolioProject): PortfolioProj
       ? [{ url: projectImageHref(project.imageUrl), alt: project.image?.alt || project.title }]
       : starter?.gallery ?? []),
     displayOrder: project.displayOrder ?? starter?.displayOrder ?? 9999,
-    linkToBuild: project.linkToBuild,
-    repositoryUrl: project.repositoryUrl,
+    linkToBuild: project.linkToBuild || starter?.linkToBuild,
+    repositoryUrl: project.repositoryUrl || starter?.repositoryUrl,
   };
 }
 
